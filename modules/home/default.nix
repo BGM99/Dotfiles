@@ -27,5 +27,6 @@
     ++ [(import ./waybar)]                        # status bar
     ++ [(import ./zsh.nix)]                       # shell
     ++ [(import ./xdg-mimes.nix)]                 # xdg default apps
-    ++ [(import ./python.nix)];                   # python
+    ++ [(import ./python.nix)]                    # python
+    ++ [(import ./r.nix)];                        # r programming
 }

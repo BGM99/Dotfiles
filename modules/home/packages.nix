@@ -52,10 +52,11 @@
     prusa-slicer
     qFlipper
     obsidian
-
+    gphoto2
     # photography
     rawtherapee
     #darktable
+    anki
 
     # music
     musescore
@@ -87,10 +88,6 @@
     # Latex
     texliveFull
     texstudio
-
-    # vhdl
-    quartus-prime-lite
-    ghdl
 
     # zig
     zig

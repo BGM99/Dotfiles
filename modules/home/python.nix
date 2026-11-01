@@ -1,5 +1,4 @@
-{ pkgs, ... }:
-{
+{ pkgs, ... }: {
   home.packages = [
     (pkgs.python312.withPackages (ppkgs: [
       # Global packages
@@ -12,6 +11,7 @@
       ppkgs.pandas
       ppkgs.seaborn
       ppkgs.pypng
+      ppkgs.keyboard
     ]))
   ];
 }
