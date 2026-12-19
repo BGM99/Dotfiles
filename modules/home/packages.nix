@@ -99,6 +99,7 @@
     rustnet                          # terminal per process monitoring
     wget
     openssl
+    nmap
 
     # kubernetes
     kubectl

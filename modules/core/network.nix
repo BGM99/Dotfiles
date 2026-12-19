@@ -1,8 +1,13 @@
-{ pkgs, ... }:
-{
+{ pkgs, ... }: {
   networking = {
     hostName = "nixos";
-    networkmanager.enable = true;
+    networkmanager = {
+      enable = true;
+      plugins = with pkgs; [
+        networkmanager-openvpn
+        networkmanager-openconnect
+      ];
+    };
     nameservers = [ "1.1.1.1" ];
     firewall = {
       enable = true;
@@ -13,6 +18,8 @@
         59010
         59011
         53317
+        8000 # WebRTC Debug
+        9000 # Remove at some point
       ];
       allowedUDPPorts = [
         59010
